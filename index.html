@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Quote Generator</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <h1 class="app-title">Quote of the Day</h1>
+
+      <div class="card" id="quote-card">
+        
+        <div class="loading-state" id="loading">
+          <div class="spinner"></div>
+          <p>Fetching a quote...</p>
+        </div>
+
+        
+        <div class="quote-content hidden" id="quote-content">
+          <span class="quote-mark">&ldquo;</span>
+          <p class="quote-text" id="quote-text"></p>
+          <p class="quote-author" id="quote-author"></p>
+        </div>
+
+        
+        <div class="error-state hidden" id="error-state">
+          <p class="error-text"> Could not load a quote. Please try again.</p>
+        </div>
+      </div>
+
+      <button class="fetch-btn" id="fetch-btn">New Quote</button>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
